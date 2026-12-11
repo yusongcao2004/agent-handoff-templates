@@ -1,0 +1,6 @@
+{
+  "status": "done",
+  "agreed_inputs": ["inputs/base.csv"],
+  "evidence": ["evidence/result.csv"],
+  "steps": []
+}
